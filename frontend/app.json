@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Sweeny AI",
+    "slug": "sweeny-ai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./public/sweeny-favicon.svg",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#202123"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "updates": {
+      "enabled": false,
+      "checkAutomatically": "never"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sweenyai.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#202123"
+      },
+      "package": "com.sweenyai.mobile"
+    },
+    "web": {
+      "favicon": "./public/favicon.svg"
+    }
+  }
+}

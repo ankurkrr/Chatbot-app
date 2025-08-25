@@ -1,0 +1,6 @@
+{
+  "command": "npm expo start --tunne;",
+  "serverUrl": "http://localhost:8083/",
+  "authenticateProxy": false,
+  "commitMode": "commits"
+}
